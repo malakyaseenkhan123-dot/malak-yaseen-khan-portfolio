@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 20px;
+    border-bottom: 1px solid #c9a44c;
+    background: #111;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #d7ad55;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 10px 13px;
+    border: 1px solid #d7ad55;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: #d7ad55;
+    color: black;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+h1 span, h2 {
+    color: #d7ad55;
+}
+
+p {
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    min-height: 75vh;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.photo {
+    width: 300px;
+    height: 350px;
+    border: 2px solid #d7ad55;
+    border-radius: 160px 160px 15px 15px;
+    background: linear-gradient(145deg, #292114, #111);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d7ad55;
+    font-size: 65px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d7ad55;
+    color: black;
+    padding: 13px 25px;
+    margin-top: 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #725923;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #333;
+    color: #999;
+}
+
+@media(max-width:700px) {
+    nav {
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .photo {
+        width: 240px;
+        height: 290px;
+    }
+}
